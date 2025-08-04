@@ -1,0 +1,49 @@
+[
+  {
+    "appId": "APP001",
+    "applicantName": "XYZ Grocery",
+    "industryType": "Grocery",
+    "location": "Pune",
+    "status": "In Progress",
+    "forwardedTo": ["Fire", "Sanitation"],
+    "departmentResponses": {
+      "Fire": {
+        "approved": true,
+        "remarks": "Fire safety checked.",
+        "letter": "fire-clearance-xyz.pdf"
+      },
+      "Sanitation": null
+    }
+  },
+  {
+    "appId": "APP002",
+    "applicantName": "ABC Chemicals",
+    "industryType": "Chemical",
+    "location": "Nagpur",
+    "status": "Pending",
+    "forwardedTo": ["Pollution", "Fire"],
+    "departmentResponses": {
+      "Pollution": {
+        "approved": false,
+        "remarks": "Emission levels too high.",
+        "letter": "pollution-reject-abc.pdf"
+      },
+      "Fire": null
+    }
+  },
+  {
+    "appId": "APP003",
+    "applicantName": "Green Textiles",
+    "industryType": "Textile",
+    "location": "Mumbai",
+    "status": "Approved",
+    "forwardedTo": ["Sanitation"],
+    "departmentResponses": {
+      "Sanitation": {
+        "approved": true,
+        "remarks": "Cleanliness standards met.",
+        "letter": "sanitation-clearance-green.pdf"
+      }
+    }
+  }
+]
